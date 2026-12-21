@@ -1,0 +1,32 @@
+Same (equals / hashCode / compareTo): Yes / Yes / Yes
+Different (equals / compareTo): Yes / Yes
+
+Car 1:Car [Engine Size = 5, Manufacturer = Ford, Model = F-150]
+Car 2:Car [Engine Size = 2, Manufacturer = Ford, Model = Mustang]
+Car 3:Car [Engine Size = 3, Manufacturer = Honda, Model = Civic]
+Car 4:Car [Engine Size = 4, Manufacturer = Honda, Model = Accord]
+Car 5:Car [Engine Size = 6, Manufacturer = Chevy, Model = Silverado]
+Car 6:Car [Engine Size = 5, Manufacturer = Dodge, Model = Ram]
+Car 7:Car [Engine Size = 4, Manufacturer = GMC, Model = Sierra]
+Car 8:Car [Engine Size = 2, Manufacturer = Toyota, Model = Rav-4]
+Car 9:Car [Engine Size = 5, Manufacturer = Toyota, Model = Tacoma]
+Car 10:Car [Engine Size = 7, Manufacturer = Honda, Model = CR-V]
+
+========= Ascending Order =========
+Car 1:Car [Engine Size = 2, Manufacturer = Ford, Model = Mustang]
+Car 2:Car [Engine Size = 2, Manufacturer = Toyota, Model = Rav-4]
+Car 3:Car [Engine Size = 3, Manufacturer = Honda, Model = Civic]
+Car 4:Car [Engine Size = 4, Manufacturer = GMC, Model = Sierra]
+Car 5:Car [Engine Size = 4, Manufacturer = Honda, Model = Accord]
+Car 6:Car [Engine Size = 5, Manufacturer = Dodge, Model = Ram]
+Car 7:Car [Engine Size = 5, Manufacturer = Ford, Model = F-150]
+Car 8:Car [Engine Size = 5, Manufacturer = Toyota, Model = Tacoma]
+Car 9:Car [Engine Size = 6, Manufacturer = Chevy, Model = Silverado]
+Car 10:Car [Engine Size = 7, Manufacturer = Honda, Model = CR-V]
+
+findMe: No
+findMeToo: Yes
+
+poll(): Car [Engine Size = 2, Manufacturer = Ford, Model = Mustang]
+
+reverse poll(): Car [Engine Size = 7, Manufacturer = Honda, Model = CR-V]
